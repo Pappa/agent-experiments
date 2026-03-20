@@ -1,1 +1,1 @@
-# agent-squad-experiments
+# agent-experiments
