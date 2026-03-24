@@ -85,7 +85,7 @@ async def handle_request(
         print("Response:", response.output.content[0]["text"])
 
 
-if __name__ == "__main__":
+def main():
     USER_ID = "user123"
     SESSION_ID = str(uuid.uuid4())
     print("Welcome to the interactive Multi-Agent system. Type 'quit' to exit.")
